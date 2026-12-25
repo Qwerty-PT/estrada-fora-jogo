@@ -1,0 +1,41 @@
+{
+  "versao": "0.14",
+  "data": "2026-12-25",
+  "novidades": [
+    "Nome novo: Estrada Fora",
+    "Quatro carros com condução e som próprios",
+    "Três dificuldades: Passeio, Normal e A Fundo",
+    "Dois carros para ganhar: o Nortada e o Trovoada",
+    "Som do motor refeito e eco nos túneis"
+  ],
+  "plataformas": {
+    "windows": {
+      "ficheiro": "EstradaFora-Windows.zip",
+      "descricao": "Windows 10 ou 11, 64 bits",
+      "bytes": 106699569,
+      "mb": 107,
+      "sha256": "dbbbc9f37ecba09e2dba1f04ffe828d9376b917c29bf3b0660f45e329ee48101"
+    },
+    "mac": {
+      "ficheiro": "EstradaFora-Mac.zip",
+      "descricao": "macOS, Apple Silicon e Intel",
+      "bytes": 137712034,
+      "mb": 138,
+      "sha256": "e67fb0c1dcff1bcf1eb98f05d4eac4a12cb830a3dee9d4fb974eb8b38735e814"
+    },
+    "steamdeck": {
+      "ficheiro": "EstradaFora-SteamDeck.zip",
+      "descricao": "Steam Deck (instalação à mão)",
+      "bytes": 102446828,
+      "mb": 102,
+      "sha256": "92547bdd60a68e51aad1369eefbb20d332c6c348906bf9e0b62f3a17677adc80"
+    },
+    "linux": {
+      "ficheiro": "EstradaFora-Linux.tar.gz",
+      "descricao": "Linux de 64 bits; também usado pelo instalador da Steam Deck",
+      "bytes": 102446436,
+      "mb": 102,
+      "sha256": "b7bf73dee74ed17cd0768175f862103304a040d950d222f52baf471d22963699"
+    }
+  }
+}
