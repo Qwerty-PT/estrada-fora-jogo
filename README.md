@@ -6,24 +6,9 @@ Jogo de condução arcade em 3D: derrapagens, dez etapas e quatro finais. Gráti
 
 ## Descarregar
 
-- [Windows](https://github.com/Qwerty-PT/estrada-fora-jogo/releases/latest/download/EstradaFora-Windows.zip) (Windows 10 ou 11, 64 bits)
-- [Mac](https://github.com/Qwerty-PT/estrada-fora-jogo/releases/latest/download/EstradaFora-Mac.zip) (Apple Silicon e Intel)
-- [Linux](https://github.com/Qwerty-PT/estrada-fora-jogo/releases/latest/download/EstradaFora-Linux.tar.gz) (64 bits)
-- [Steam Deck, à mão](https://github.com/Qwerty-PT/estrada-fora-jogo/releases/latest/download/EstradaFora-SteamDeck.zip)
+Na [página do jogo](https://cantinhodonuno.com/estradafora/#descarregar) estão os downloads para Windows, Mac e Linux e as instruções para a [Steam Deck](https://cantinhodonuno.com/estradafora/#steam-deck).
 
-## Steam Deck
-
-No ambiente de trabalho, abre o Konsole e cola:
-
-```
-curl -fsSL https://github.com/Qwerty-PT/estrada-fora-jogo/releases/latest/download/instalar.sh | bash
-```
-
-Serve para instalar e para atualizar. Para remover:
-
-```
-curl -fsSL https://github.com/Qwerty-PT/estrada-fora-jogo/releases/latest/download/instalar.sh | bash -s -- --remover
-```
+As versões publicadas ficam em [Releases](https://github.com/Qwerty-PT/estrada-fora-jogo/releases).
 
 ## Créditos
 
