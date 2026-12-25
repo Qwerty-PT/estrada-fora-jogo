@@ -11,6 +11,7 @@
   "plataformas": {
     "windows": {
       "ficheiro": "EstradaFora-Windows.zip",
+      "url": "https://cantinhodonuno.com/estradafora/ficheiros/EstradaFora-Windows.zip",
       "descricao": "Windows 10 ou 11, 64 bits",
       "bytes": 106699569,
       "mb": 107,
@@ -18,6 +19,7 @@
     },
     "mac": {
       "ficheiro": "EstradaFora-Mac.zip",
+      "url": "https://cantinhodonuno.com/estradafora/ficheiros/EstradaFora-Mac.zip",
       "descricao": "macOS, Apple Silicon e Intel",
       "bytes": 137712034,
       "mb": 138,
@@ -25,6 +27,7 @@
     },
     "steamdeck": {
       "ficheiro": "EstradaFora-SteamDeck.zip",
+      "url": "https://cantinhodonuno.com/estradafora/ficheiros/EstradaFora-SteamDeck.zip",
       "descricao": "Steam Deck (instalação à mão)",
       "bytes": 102446828,
       "mb": 102,
@@ -32,10 +35,19 @@
     },
     "linux": {
       "ficheiro": "EstradaFora-Linux.tar.gz",
-      "descricao": "Linux de 64 bits; também usado pelo instalador da Steam Deck",
+      "url": "https://cantinhodonuno.com/estradafora/ficheiros/EstradaFora-Linux.tar.gz",
+      "descricao": "Linux de 64 bits",
       "bytes": 102446436,
       "mb": 102,
       "sha256": "b7bf73dee74ed17cd0768175f862103304a040d950d222f52baf471d22963699"
+    },
+    "instalador": {
+      "ficheiro": "EstradaFora-SteamDeck.tar.xz",
+      "url": "https://raw.githubusercontent.com/Qwerty-PT/estrada-fora-jogo/pacote-0.14/EstradaFora-SteamDeck.tar.xz",
+      "descricao": "Usado pelo instalador da Steam Deck",
+      "bytes": 87621164,
+      "mb": 88,
+      "sha256": "2d8077b1d0a9ed95a15dc4b80381ae03de1b941b536692cedd3167d250975d6d"
     }
   }
 }
